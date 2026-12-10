@@ -1,0 +1,24 @@
+﻿@page "/"
+
+<PageTitle>FitForge Personal Training</PageTitle>
+
+<div class="p-5 mb-4 bg-light rounded-3 text-center">
+    <h1 class="display-5 fw-bold">Train smarter with your trainer</h1>
+    <p class="lead">View workout plans and book sessions online.</p>
+    <AuthorizeView>
+        <Authorized>
+            <a class="btn btn-primary btn-lg" href="workoutplans">My Workout Plans</a>
+            <a class="btn btn-success btn-lg" href="bookings">My Bookings</a>
+        </Authorized>
+        <NotAuthorized>
+            <a class="btn btn-primary btn-lg" href="Account/Register">Get Started</a>
+            <a class="btn btn-outline-secondary btn-lg" href="Account/Login">Login</a>
+        </NotAuthorized>
+    </AuthorizeView>
+</div>
+
+<div class="row text-center">
+    <div class="col-md-4"><h4>Workout Plans</h4><p>Plans made by your trainer.</p></div>
+    <div class="col-md-4"><h4>Book Sessions</h4><p>Pick a free time slot.</p></div>
+    <div class="col-md-4"><h4>Stay Motivated</h4><p>Simple, clear and mobile-friendly.</p></div>
+</div>
